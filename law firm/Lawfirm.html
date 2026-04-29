@@ -1,0 +1,607 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>The Truthful Law Firm - Professional Legal Services</title>
+    <link rel="stylesheet" href="lawfirm.css" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Inter:wght@300;400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css"
+    />
+    <form id="contactForm" action="process-contact.php" method="POST"></form>
+  </head>
+  <body>
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+      <div class="nav-container">
+        <div class="nav-logo">
+          <h2>Truthful LawFirm</h2>
+        </div>
+        <div class="nav-menu" id="nav-menu">
+          <a href="#home" class="nav-link">Home</a>
+          <a href="#about" class="nav-link">About</a>
+          <a href="#services" class="nav-link">Services</a>
+          <a href="#team" class="nav-link">Team</a>
+          <a href="#testimonials" class="nav-link">Reviews</a>
+          <a href="#contact" class="nav-link">Contact</a>
+          <a href="#consultation" class="nav-link cta-button"
+            >Free Consultation</a
+          >
+        </div>
+        <div class="hamburger" id="hamburger">
+          <span class="bar"></span>
+          <span class="bar"></span>
+          <span class="bar"></span>
+        </div>
+      </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+      <div class="hero-content">
+        <div class="hero-text">
+          <h1>Expert Legal Representation You Can Trust</h1>
+          <p>
+            With over 25 years of combined experience, our dedicated team
+            provides comprehensive legal services to protect your rights and
+            interests.
+          </p>
+          <div class="hero-buttons">
+            <a href="#consultation" class="btn-primary">Free Consultation</a>
+            <a href="#services" class="btn-secondary">Our Services</a>
+          </div>
+        </div>
+        <div class="hero-stats">
+          <div class="stat-item">
+            <h3>500+</h3>
+            <p>Cases Won</p>
+          </div>
+          <div class="stat-item">
+            <h3>98%</h3>
+            <p>Success Rate</p>
+          </div>
+          <div class="stat-item">
+            <h3>25+</h3>
+            <p>Years Experience</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+      <div class="container">
+        <div class="about-content">
+          <div class="about-text">
+            <h2>About Truthful Lawfirm</h2>
+            <p>
+              Founded in 1998, The Truthful Law Firm has established itself as a
+              premier law firm dedicated to providing exceptional legal
+              services. Our team of experienced attorneys specializes in various
+              areas of law, ensuring comprehensive representation for our
+              clients.
+            </p>
+            <p>
+              We believe in building strong attorney-client relationships based
+              on trust, transparency, and results. Our commitment to excellence
+              has earned us recognition within the legal community and the trust
+              of thousands of satisfied clients.
+            </p>
+            <div class="about-features">
+              <div class="feature-item">
+                <i class="fas fa-shield-alt"></i>
+                <h4>Trusted Representation</h4>
+                <p>Protecting your rights with unwavering dedication</p>
+              </div>
+              <div class="feature-item">
+                <i class="fas fa-clock"></i>
+                <h4>24/7 Availability</h4>
+                <p>We're here when you need us most</p>
+              </div>
+              <div class="feature-item">
+                <i class="fas fa-award"></i>
+                <h4>Award Winning</h4>
+                <p>Recognized for excellence in legal practice</p>
+              </div>
+            </div>
+          </div>
+          <div class="about-image">
+            <img
+              src="https://images.unsplash.com/photo-1589994965851-a8f479c573a9?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1000&q=80"
+              alt="Law firm office"
+            />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="services">
+      <div class="container">
+        <div class="section-header">
+          <h2>Our Legal Services</h2>
+          <p>Comprehensive legal solutions tailored to your specific needs</p>
+        </div>
+        <div class="services-grid">
+          <div class="service-card">
+            <div class="service-icon">
+              <i class="fas fa-balance-scale"></i>
+            </div>
+            <h3>Business Law</h3>
+            <p>
+              Corporate formation, contracts, mergers & acquisitions, and
+              commercial litigation.
+            </p>
+            <ul>
+              <li>Contract Drafting & Review</li>
+              <li>Corporate Governance</li>
+              <li>Business Disputes</li>
+            </ul>
+            <a href="#consultation" class="service-link"
+              >Learn More <i class="fas fa-arrow-right"></i
+            ></a>
+          </div>
+          <div class="service-card">
+            <div class="service-icon">
+              <i class="fas fa-home"></i>
+            </div>
+            <h3>Real Estate Law</h3>
+            <p>
+              Property transactions, zoning issues, landlord-tenant disputes,
+              and title issues.
+            </p>
+            <ul>
+              <li>Property Purchase & Sale</li>
+              <li>Lease Agreements</li>
+              <li>Zoning Compliance</li>
+            </ul>
+            <a href="#consultation" class="service-link"
+              >Learn More <i class="fas fa-arrow-right"></i
+            ></a>
+          </div>
+          <div class="service-card">
+            <div class="service-icon">
+              <i class="fas fa-users"></i>
+            </div>
+            <h3>Family Law</h3>
+            <p>
+              Divorce, child custody, adoption, and other family-related legal
+              matters.
+            </p>
+            <ul>
+              <li>Divorce Proceedings</li>
+              <li>Child Custody</li>
+              <li>Spousal Support</li>
+            </ul>
+            <a href="#consultation" class="service-link"
+              >Learn More <i class="fas fa-arrow-right"></i
+            ></a>
+          </div>
+          <div class="service-card">
+            <div class="service-icon">
+              <i class="fas fa-car-crash"></i>
+            </div>
+            <h3>Personal Injury</h3>
+            <p>
+              Car accidents, slip and fall, medical malpractice, and wrongful
+              death cases.
+            </p>
+            <ul>
+              <li>Auto Accidents</li>
+              <li>Medical Malpractice</li>
+              <li>Wrongful Death</li>
+            </ul>
+            <a href="#consultation" class="service-link"
+              >Learn More <i class="fas fa-arrow-right"></i
+            ></a>
+          </div>
+          <div class="service-card">
+            <div class="service-icon">
+              <i class="fas fa-gavel"></i>
+            </div>
+            <h3>Criminal Defense</h3>
+            <p>
+              DUI, drug offenses, assault charges, and other criminal matters.
+            </p>
+            <ul>
+              <li>DUI Defense</li>
+              <li>Drug Charges</li>
+              <li>Assault Defense</li>
+            </ul>
+            <a href="#consultation" class="service-link"
+              >Learn More <i class="fas fa-arrow-right"></i
+            ></a>
+          </div>
+          <div class="service-card">
+            <div class="service-icon">
+              <i class="fas fa-file-contract"></i>
+            </div>
+            <h3>Estate Planning</h3>
+            <p>Wills, trusts, probate, and estate administration services.</p>
+            <ul>
+              <li>Will Preparation</li>
+              <li>Trust Creation</li>
+              <li>Probate Administration</li>
+            </ul>
+            <a href="#consultation" class="service-link"
+              >Learn More <i class="fas fa-arrow-right"></i
+            ></a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Team Section -->
+    <section id="team" class="team">
+      <div class="container">
+        <div class="section-header">
+          <h2>Meet Our Attorneys</h2>
+          <p>Experience legal professionals dedicated to your success</p>
+        </div>
+        <div class="team-grid">
+          <div class="team-card">
+            <img src="images/efua Bentum.jpg" alt="Maame Efua Bentum" />
+            <div class="team-info">
+              <h3>Maame Efua Bentum</h3>
+              <p>Senior Partner</p>
+              <p class="team-bio">
+                20+ years specializing in business law and corporate litigation.
+                Harvard Law graduate with extensive trial experience.
+              </p>
+              <div class="team-contact">
+                <a
+                  href="https://wa.me/233556408910"
+                  target="_blank"
+                  rel="noopener"
+                  ><i class="fab fa-whatsapp"></i
+                ></a>
+                <a
+                  href="https://www.linkedin.com/in/maame-efua-bentum-30904922a?lipi=urn%3Ali%3Apage%3Ad_flagship3_profile_view_base_contact_details%3BeNSW62TfRpOQLCapnCjDnw%3D%3D"
+                  target="_blank"
+                  rel="noopener"
+                  ><i class="fab fa-linkedin"></i
+                ></a>
+              </div>
+            </div>
+          </div>
+          <div class="team-card">
+            <img src="images/nana yaa konadu.jpg" alt="Nana Yaa Konadu" />
+            <div class="team-info">
+              <h3>Nana Yaa Konadu</h3>
+              <p>Partner</p>
+              <p class="team-bio">
+                As a dedicated lawyer with experience in both litigation and
+                corporate commercial law, I bring a comprehensive understanding
+                of legal principles and a strong commitment to client advocacy.
+                My background includes successfully representing clients on
+                complex legal disputes while also providing strategic counsel on
+                corporate governance, contract negotiations, and compliance
+                matters.
+              </p>
+              <div class="team-contact">
+                <a
+                  href="https://wa.me/233556408910"
+                  target="_blank"
+                  rel="noopener"
+                  ><i class="fab fa-whatsapp"></i
+                ></a>
+                <a
+                  href="https://www.linkedin.com/in/nana-yaa-konadu-30904922a"
+                  target="_blank"
+                  rel="noopener"
+                  ><i class="fab fa-linkedin"></i
+                ></a>
+              </div>
+            </div>
+          </div>
+          <div class="team-card">
+            <img
+              src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=400&q=80"
+              alt="Emily Rodriguez"
+            />
+            <div class="team-info">
+              <h3>Emily Rodriguez</h3>
+              <p>Associate Attorney</p>
+              <p class="team-bio">
+                Specializes in family law and personal injury cases. Known for
+                compassionate representation and achieving favorable outcomes.
+              </p>
+              <div class="team-contact">
+                <a
+                  href="https://wa.me/233556408910"
+                  target="_blank"
+                  rel="noopener"
+                  ><i class="fab fa-whatsapp"></i
+                ></a>
+                <a href="https://linkedin.com" target="_blank" rel="noopener"
+                  ><i class="fab fa-linkedin"></i
+                ></a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section id="testimonials" class="testimonials">
+      <div class="container">
+        <div class="section-header">
+          <h2>Client Testimonials</h2>
+          <p>What our clients say about our legal services</p>
+        </div>
+        <div class="testimonials-slider">
+          <button
+            class="carousel-btn prev"
+            onclick="previousTestimonial()"
+            aria-label="Previous testimonial"
+          >
+            <i class="fas fa-chevron-left"></i>
+          </button>
+          <button
+            class="carousel-btn next"
+            onclick="nextTestimonial()"
+            aria-label="Next testimonial"
+          >
+            <i class="fas fa-chevron-right"></i>
+          </button>
+          <div class="testimonial active">
+            <div class="testimonial-content">
+              <div class="stars">
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+              </div>
+              <p>
+                "The Truthful Law Firm handled my business dispute with
+                exceptional professionalism. They secured a favorable settlement
+                that exceeded my expectations. Highly recommend their services!"
+              </p>
+              <div class="client-info">
+                <strong>John Martinez</strong>
+                <span>CEO, Tech Innovations</span>
+              </div>
+            </div>
+          </div>
+          <div class="testimonial">
+            <div class="testimonial-content">
+              <div class="stars">
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+              </div>
+              <p>
+                "The team at The Truthful Law Firm guided me through a complex
+                real estate transaction. Their attention to detail and expertise
+                made the process smooth and stress-free."
+              </p>
+              <div class="client-info">
+                <strong>Sarah Thompson</strong>
+                <span>Property Investor</span>
+              </div>
+            </div>
+          </div>
+          <div class="testimonial">
+            <div class="testimonial-content">
+              <div class="stars">
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+              </div>
+              <p>
+                "After my car accident, The Truthful Law Firm fought tirelessly
+                for my rights. They secured compensation that covered all my
+                medical expenses and lost wages. Forever grateful!"
+              </p>
+              <div class="client-info">
+                <strong>Robert Davis</strong>
+                <span>Personal Injury Client</span>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="slider-controls">
+          <span class="dot active" onclick="currentTestimonial(1)"></span>
+          <span class="dot" onclick="currentTestimonial(2)"></span>
+          <span class="dot" onclick="currentTestimonial(3)"></span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+      <div class="container">
+        <div class="contact-content">
+          <div class="contact-info">
+            <h2>Get In Touch</h2>
+            <p>
+              Ready to discuss your legal needs? Contact us today for a free
+              consultation.
+            </p>
+            <div class="contact-details">
+              <div class="contact-item">
+                <i class="fas fa-map-marker-alt"></i>
+                <div>
+                  <h4>Office Address</h4>
+                  <p>
+                    123 Legal Plaza, Suite 450<br />Downtown District, NY 10001
+                  </p>
+                </div>
+              </div>
+              <div class="contact-item">
+                <i class="fas fa-phone"></i>
+                <div>
+                  <h4>Phone Number</h4>
+                  <p>0556408910</p>
+                </div>
+              </div>
+              <div class="contact-item">
+                <i class="fab fa-whatsapp"></i>
+                <div>
+                  <h4>WhatsApp</h4>
+                  <p>
+                    <a
+                      href="https://wa.me/233556408910"
+                      target="_blank"
+                      rel="noopener"
+                      >+233 55 640 8910</a
+                    >
+                  </p>
+                </div>
+              </div>
+              <div class="contact-item">
+                <i class="fas fa-clock"></i>
+                <div>
+                  <h4>Office Hours</h4>
+                  <p>
+                    Monday - Friday: 8:00 AM - 6:00 PM<br />Saturday: 9:00 AM -
+                    2:00 PM
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="contact-form">
+            <form id="contactForm">
+              <div class="form-group">
+                <input
+                  type="text"
+                  id="name"
+                  name="name"
+                  placeholder="Your Name"
+                  required
+                />
+              </div>
+              <div class="form-group">
+                <input
+                  type="email"
+                  id="email"
+                  name="email"
+                  placeholder="Your Email"
+                  required
+                />
+              </div>
+              <div class="form-group">
+                <input
+                  type="tel"
+                  id="phone"
+                  name="phone"
+                  placeholder="Your Phone"
+                />
+              </div>
+              <div class="form-group">
+                <select id="service" name="service" required>
+                  <option value="">Select Service</option>
+                  <option value="business">Business Law</option>
+                  <option value="real-estate">Real Estate Law</option>
+                  <option value="family">Family Law</option>
+                  <option value="personal-injury">Personal Injury</option>
+                  <option value="criminal">Criminal Defense</option>
+                  <option value="estate">Estate Planning</option>
+                </select>
+              </div>
+              <div class="form-group">
+                <textarea
+                  id="message"
+                  name="message"
+                  placeholder="Tell us about your case"
+                  rows="5"
+                  required
+                ></textarea>
+              </div>
+              <button type="submit" class="btn-primary">Send Message</button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section id="consultation" class="cta">
+      <div class="container">
+        <div class="cta-content">
+          <h2>Ready to Discuss Your Case?</h2>
+          <p>
+            Schedule a free consultation with our experienced attorneys. No
+            obligation, just expert legal advice.
+          </p>
+          <a href="#contact" class="btn-primary">Book Free Consultation</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <div class="container">
+        <div class="footer-content">
+          <div class="footer-section">
+            <h3>The Truthful Law Firm</h3>
+            <p>
+              Providing expert legal representation with integrity,
+              professionalism, and dedication to our clients' success.
+            </p>
+            <div class="social-links">
+              <a href="https://github.com/Eben-Morata"><i class="fab fa-github"></i></a>
+              <a href="https://www.linkedin.com/in/eben-morata-05161426a/"><i class="fab fa-linkedin"></i></a>
+            </div>
+          </div>
+          <div class="footer-section">
+            <h4>Practice Areas</h4>
+            <ul>
+              <li><a href="#services">Business Law</a></li>
+              <li><a href="#services">Real Estate Law</a></li>
+              <li><a href="#services">Family Law</a></li>
+              <li><a href="#services">Personal Injury</a></li>
+              <li><a href="#services">Criminal Defense</a></li>
+              <li><a href="#services">Estate Planning</a></li>
+            </ul>
+          </div>
+          <div class="footer-section">
+            <h4>Quick Links</h4>
+            <ul>
+              <li><a href="#about">About Us</a></li>
+              <li><a href="#team">Our Team</a></li>
+              <li><a href="#testimonials">Testimonials</a></li>
+              <li><a href="#contact">Contact</a></li>
+              <li><a href="#">Privacy Policy</a></li>
+              <li><a href="#">Terms of Service</a></li>
+            </ul>
+          </div>
+          <div class="footer-section">
+            <h4>Contact Info</h4>
+            <ul>
+              <li>
+                <i class="fas fa-map-marker-alt"></i> KASOA ABC MALL BUILDING,
+                GH 10001
+              </li>
+              <li><i class="fas fa-phone"></i> 0556408910</li>
+              <li>
+                <i class="fas fa-envelope"></i> ebenmorata77@gmail.com
+              </li>
+              <li><i class="fas fa-clock"></i> Mon-Fri: 8AM-6PM</li>
+            </ul>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          <p>
+            &copy; 2026 The Truthful Law Firm. All rights reserved. | Attorney
+            Advertising
+          </p>
+        </div>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
